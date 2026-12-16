@@ -4,8 +4,6 @@ import { PORTFOLIO_PROJECTS, getProjectById } from '@/data/projects';
 import { resolveProjectsWithLocalImages } from '@/lib/resolveProjectImages';
 import { CaseStudyView } from '@/components/CaseStudyView';
 
-export const dynamic = 'force-dynamic';
-
 interface ProjectPageProps {
   params: Promise<{ id: string }>;
 }

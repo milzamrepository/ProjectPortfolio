@@ -4,8 +4,6 @@ import { resolveProjectsWithLocalImages } from '@/lib/resolveProjectImages';
 import { ProjectCard } from '@/components/ProjectCard';
 import { ContactSection } from '@/components/ContactSection';
 
-export const dynamic = 'force-dynamic';
-
 const CAPABILITIES = [
   'UI/UX Product Design',
   'Information Architecture & User Flows',

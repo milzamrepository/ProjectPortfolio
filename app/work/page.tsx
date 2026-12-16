@@ -2,8 +2,6 @@ import type { Metadata } from 'next';
 import { resolveProjectsWithLocalImages } from '@/lib/resolveProjectImages';
 import { WorkArchiveClient } from '@/components/WorkArchiveClient';
 
-export const dynamic = 'force-dynamic';
-
 export const metadata: Metadata = {
   title: 'Work | Milzam UI/UX Designer Portfolio',
   description:

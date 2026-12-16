@@ -152,6 +152,9 @@ function resolveLocalMatch(defaultPath: string, files: string[]): string | null 
 
 export function resolveProjectsWithLocalImages(): PortfolioProject[] {
   const files = getAvailableImageFiles();
+  if (files.length === 0) {
+    return PORTFOLIO_PROJECTS;
+  }
 
   return PORTFOLIO_PROJECTS.map((project) => {
     const resolvedThumbnail =

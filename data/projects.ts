@@ -32,22 +32,22 @@ export interface PortfolioProject {
 
 export const IMAGE_ASSETS = {
   kbstarHomeThumb: '/images/background-1-b36863.png',
-  kbstarMobileOverview: '/images/kbstar_mobile.jpg',
+  kbstarMobileOverview: '/images/kbstar_mobile.png',
   kbstarShowcase2: '/images/kbstar_showcase_2.png',
-  kbstarbizWeb: '/images/kbstarbiz_web.jpg',
+  kbstarbizWeb: '/images/kbstarbiz_web.png',
   kbstarbizShowcase2: '/images/kbstarbiz_showcase_2.png',
   kbstarbizShowcase3: '/images/kbstarbiz_showcase_3.png',
   kbstarbizShowcase4: '/images/kbstarbiz_showcase_4.png',
   kbstarbizShowcase5: '/images/kbstarbiz_showcase_5.png',
   kbstarbizShowcase6: '/images/kbstarbiz_showcase_6.png',
-  trustSolutions: '/images/trust_solutions.jpg',
+  trustSolutions: '/images/trust_solutions.png',
   trustShowcase2: '/images/trust_showcase_2.png',
   trustShowcase3: '/images/trust_showcase_3.png',
   trustShowcase4: '/images/trust_showcase_4.png',
   trustShowcase5: '/images/trust_showcase_5.png',
-  itConsultantLanding: '/images/it_consultant_landing.jpg',
+  itConsultantLanding: '/images/it_consultant_landing.png',
   itConsultantShowcase2: '/images/it_consultant_showcase_2.png',
-  cartsierMobile: '/images/cartsier_mobile.jpg',
+  cartsierMobile: '/images/cartsier_mobile.png',
   cartsierShowcase2: '/images/cartsier_showcase_2.png',
 } as const;
 
