@@ -29,7 +29,7 @@ export default function HomePage() {
             Designing clear, structured interfaces for digital products.
           </h1>
           <p className="text-[18px] leading-[28px] font-normal text-light-on-surface-muted text-pretty max-w-prose">
-            I&apos;m Milzam, a UI/UX designer creating intuitive websites and
+            I&apos;m Milzam, an UI/UX Designer creating intuitive website and
             digital applications through thoughtful design and seamless user
             experiences.
           </p>
