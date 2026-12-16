@@ -49,6 +49,8 @@ export const IMAGE_ASSETS = {
   itConsultantShowcase2: '/images/it_consultant_showcase_2.png',
   cartsierMobile: '/images/cartsier_mobile.png',
   cartsierShowcase2: '/images/cartsier_showcase_2.png',
+  flowAuthMobile: '/images/flow_register_sign_in.png',
+  flowAuthShowcase2: '/images/flow_register_sign_in_showcase_2.png',
 } as const;
 
 export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
@@ -368,6 +370,65 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       {
         src: IMAGE_ASSETS.cartsierShowcase2,
         alt: 'Cartsier Check Out App cart customization and checkout flow',
+        optional: true,
+      },
+    ],
+  },
+  {
+    id: 'flow-register-sign-in',
+    slug: 'flow-register-and-sign-in-mobile-app',
+    title: 'Flow Register and Sign In - Mobile App',
+    category: 'Mobile App',
+    year: '2025',
+    role: 'UI/UX Designer',
+    tools: ['Figma'],
+    thumbnail: IMAGE_ASSETS.flowAuthMobile,
+    thumbnailAlt:
+      'Flow Register and Sign In mobile app screens showing clean sign in and registration flows',
+    summary:
+      'A mobile authentication interface designed to simplify account access through clean layouts, intuitive form interactions, and a seamless sign in and registration experience.',
+    overview:
+      'A mobile authentication UI/UX concept featuring Sign Up, Sign In, and Forgot Password screens, designed to provide a seamless and user friendly account access experience. The interface combines a clean layout, structured form fields, and modern purple gradient accents to create a welcoming visual identity. With a focus on simplicity and accessibility, the design helps users navigate authentication tasks quickly and comfortably.',
+    objectives: [
+      'Create a clean and minimal authentication interface that makes account access simple and intuitive.',
+      'Improve form usability through clear labels, structured input fields, password visibility, and Remember Me options.',
+      'Design a straightforward password recovery flow that helps users regain account access with minimal friction.',
+      'Maintain visual consistency across all authentication screens through a cohesive purple gradient color palette.',
+    ],
+    process: [
+      {
+        step: '01',
+        title: 'Authentication Flow Planning',
+        description:
+          'Structured the core user journey across Sign Up, Sign In, and Forgot Password screens to ensure users can access and recover their accounts through clear navigation.',
+      },
+      {
+        step: '02',
+        title: 'Form Design & Interaction Patterns',
+        description:
+          'Designed structured input fields with clear labels and placeholders, alongside password visibility and Remember Me options to improve form usability.',
+      },
+      {
+        step: '03',
+        title: 'Visual Language & UI Composition',
+        description:
+          'Applied a minimal layout with spacious elements, soft shadows, and purple gradient accents to create a modern visual identity while keeping the interface easy to navigate.',
+      },
+      {
+        step: '04',
+        title: 'Prototyping & Interface Refinement',
+        description:
+          'Developed the screens in Figma and refined the visual hierarchy, component consistency, and interaction flow to deliver a cohesive authentication experience.',
+      },
+    ],
+    gallery: [
+      {
+        src: IMAGE_ASSETS.flowAuthMobile,
+        alt: 'Flow Register and Sign In mobile authentication screens',
+      },
+      {
+        src: IMAGE_ASSETS.flowAuthShowcase2,
+        alt: 'Flow Register and Sign In form interaction and verification views',
         optional: true,
       },
     ],
