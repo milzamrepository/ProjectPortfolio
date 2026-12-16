@@ -142,12 +142,6 @@ const ASSET_KEYWORD_MAP: Record<
     keywords: ['flow_register_sign_in', 'flow-register-sign-in', 'flow_auth'],
     exclude: ['showcase'],
   },
-  [IMAGE_ASSETS.flowAuthShowcase2]: {
-    keywords: [
-      'flow_register_sign_in_showcase_2',
-      'flow-register-sign-in-showcase-2',
-    ],
-  },
 };
 
 function resolveLocalMatch(defaultPath: string, files: string[]): string | null {

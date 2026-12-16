@@ -50,7 +50,6 @@ export const IMAGE_ASSETS = {
   cartsierMobile: '/images/cartsier_mobile.png',
   cartsierShowcase2: '/images/cartsier_showcase_2.png',
   flowAuthMobile: '/images/flow_register_sign_in.png',
-  flowAuthShowcase2: '/images/flow_register_sign_in_showcase_2.png',
 } as const;
 
 export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
@@ -425,11 +424,6 @@ export const PORTFOLIO_PROJECTS: PortfolioProject[] = [
       {
         src: IMAGE_ASSETS.flowAuthMobile,
         alt: 'Flow Register and Sign In mobile authentication screens',
-      },
-      {
-        src: IMAGE_ASSETS.flowAuthShowcase2,
-        alt: 'Flow Register and Sign In form interaction and verification views',
-        optional: true,
       },
     ],
   },

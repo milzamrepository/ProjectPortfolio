@@ -17,8 +17,7 @@ export type ImageSlotKey =
   | 'itConsultantShowcase2'
   | 'cartsierMobile'
   | 'cartsierShowcase2'
-  | 'flowAuthMobile'
-  | 'flowAuthShowcase2';
+  | 'flowAuthMobile';
 
 export interface ImageSlotDefinition {
   key: ImageSlotKey;
@@ -222,16 +221,6 @@ export const IMAGE_SLOT_DEFINITIONS: ImageSlotDefinition[] = [
     stem: 'flow_register_sign_in',
     defaultExt: 'png',
     required: true,
-  },
-  {
-    key: 'flowAuthShowcase2',
-    projectId: 'flow-register-sign-in',
-    projectTitle: 'Flow Register and Sign In - Mobile App',
-    label: 'UI Showcase — Screen 2 (Optional)',
-    description: 'Additional Flow Register and Sign In screen in UI Showcase.',
-    stem: 'flow_register_sign_in_showcase_2',
-    defaultExt: 'png',
-    required: false,
   },
 ];
 
