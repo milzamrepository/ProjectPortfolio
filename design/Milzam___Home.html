@@ -1,0 +1,695 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Milzam | UI/UX Designer Portfolio</title>
+  <meta name="description" content="Minimalist portfolio of Milzam, a UI/UX Designer focused on mobile applications, business web platforms, and editorial digital products.">
+  <meta property="og:title" content="Milzam | UI/UX Designer Portfolio">
+  <meta property="og:description" content="Selected UI/UX design case studies including KBstar Mobile Banking App, KBstarbiz, Trust Solutions, and IT Consultant landing page.">
+  <meta property="og:type" content="website">
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1c47986b0bc0f771===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': '#171717',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-hover': '#2F3130',
+        'light-on-primary-hover': '#FFFFFF',
+        'light-surface': '#F7F7F5',
+        'light-on-surface': '#171717',
+        'light-surface-container': '#F1F1EF',
+        'light-on-surface-container': '#171717',
+        'light-surface-elevated': '#FFFFFF',
+        'light-on-surface-elevated': '#171717',
+        'light-on-surface-muted': '#5D5F5D',
+        'light-border-subtle': '#E2E3E1',
+        'light-border-strong': '#C6C7C5',
+        'dark-primary': '#F7F7F5',
+        'dark-on-primary': '#171717',
+        'dark-primary-hover': '#E2E3E1',
+        'dark-on-primary-hover': '#171717',
+        'dark-surface': '#171717',
+        'dark-on-surface': '#F7F7F5',
+        'dark-surface-container': '#1F201F',
+        'dark-on-surface-container': '#F7F7F5',
+        'dark-surface-elevated': '#242524',
+        'dark-on-surface-elevated': '#F7F7F5',
+        'dark-on-surface-muted': '#ABABAA',
+        'dark-border-subtle': '#2F3130',
+        'dark-border-strong': '#454746',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Roboto"', 'sans-serif'],
+        'headline': ['"Roboto"', 'sans-serif'],
+        'title': ['"Roboto"', 'sans-serif'],
+        'body': ['"Roboto"', 'sans-serif'],
+        'label': ['"Roboto"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-1.2px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.3px', fontWeight: '400' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'title-md': ['18px', { lineHeight: '26px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['15px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.4px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'media-hover': '300ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'media-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'media-hover': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&amp;family=Roboto+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; } [hidden] { display: none !important; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Minimal Navbar -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-border-subtle">
+      <div class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl h-16 flex items-center justify-between gap-4">
+        <a href="../home/Home.html" class="font-title text-title-md text-light-on-surface hover:text-light-on-surface-muted transition-colors duration-state-change ease-state-change focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary">
+          <span data-design-text-token="title-md">Milzam</span>
+        </a>
+
+        <nav aria-label="Primary navigation" class="hidden sm:flex items-center gap-gutter-xl">
+          <a href="../work/Work.html" class="font-label text-label-lg text-light-on-surface-muted hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Work</span>
+          </a>
+          <a href="#about" class="font-label text-label-lg text-light-on-surface-muted hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="#contact" class="font-label text-label-lg text-light-on-surface-muted hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </nav>
+
+        <button id="mobile-menu-toggle" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-menu" class="sm:hidden inline-flex items-center justify-center w-10 h-10 rounded-full border border-light-border-subtle bg-light-surface text-light-on-surface hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+          <span id="mobile-menu-icon" class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+        </button>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-menu" aria-label="Mobile navigation" hidden class="sm:hidden border-t border-light-border-subtle bg-light-surface px-gutter-lg py-gutter-md">
+        <div class="flex flex-col gap-gutter-sm">
+          <a href="../work/Work.html" class="py-2 font-label text-label-lg text-light-on-surface-muted hover:text-light-on-surface">
+            <span data-design-text-token="label-lg">Work</span>
+          </a>
+          <a href="#about" class="py-2 font-label text-label-lg text-light-on-surface-muted hover:text-light-on-surface">
+            <span data-design-text-token="label-lg">About</span>
+          </a>
+          <a href="#contact" class="py-2 font-label text-label-lg text-light-on-surface-muted hover:text-light-on-surface">
+            <span data-design-text-token="label-lg">Contact</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Introduction -->
+      <section class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl pt-section-sm pb-section-sm md:pt-section-lg md:pb-section-lg border-b border-light-border-subtle">
+        <div class="max-w-3xl flex flex-col gap-gutter-lg">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-muted uppercase tracking-wider">UI/UX Designer</span>
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-display text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance">Designing clear, structured interfaces for digital products.</h1>
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-muted text-pretty max-w-prose">I&#39;m Milzam, a UI/UX designer creating intuitive websites and digital applications through thoughtful design and seamless user experiences.</p>
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+            <a href="../work/Work.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-6 py-3 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">View all work</span>
+            </a>
+            <a href="#contact" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-6 py-3 rounded-full border border-light-border-strong bg-light-surface-elevated text-light-on-surface hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">Get in touch</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Selected Works Grid -->
+      <section aria-labelledby="selected-works-heading" class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-section-lg border-b border-light-border-subtle">
+        <div class="flex flex-wrap items-baseline justify-between gap-4 mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 id="selected-works-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Selected Works</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-muted">A curated set of mobile application and website projects.</p>
+          </div>
+          <a href="../work/Work.html" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-on-surface hover:text-light-on-surface-muted transition-colors duration-state-change ease-state-change">
+            <span data-design-text-token="label-lg">All projects</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div id="selected-works-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl items-stretch"><a href="../project-detail/ProjectDetail.html?project=kbstar-mobile-banking" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col rounded-md border border-light-border-subtle bg-light-surface-elevated overflow-hidden hover:border-light-border-strong focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change"><div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container border-b border-light-border-subtle"><img src="https://lh3.googleusercontent.com/aida/ALJJyrBOm_KAKQvUdax0D652_DHE-Of0ooREIaapkc3Xe5J91jHnb-QSdcke5ouuVm_bZdRobRc_8pOT_BghTjRhEDqxTRcEortngFp1y_FdB0oREdn2YGPhl30DZpDOmwKfLa01b3AIsC2KZk7oLI98ilSAVuXAXBrCX12qC6gK6CVKBIXGfSDzCQFMMFcxbnVZMc3-jYLDB0VbE2hDsmnYYlJvJYwKaiajirpD9AEdgxg14i4CBKPvQiCK" alt="KBstar Mobile Banking App screens showing home dashboard, top-up and bills" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-media-hover ease-media-hover" data-stitch-original-src="ff55bd4f741be0f3===../../uploads/background-1-b36863.png"></div><div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1"><header class="flex items-baseline justify-between gap-4"><h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">KBstar Mobile Banking App</h3><span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-muted shrink-0">Mobile App</span></header><p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-muted text-pretty">A mobile banking app interface for KBstar focused on a user-friendly and visually streamlined experience for everyday financial activities.</p></div></a><a href="../project-detail/ProjectDetail.html?project=kbstarbiz" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col rounded-md border border-light-border-subtle bg-light-surface-elevated overflow-hidden hover:border-light-border-strong focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change"><div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container border-b border-light-border-subtle"><img src="https://lh3.googleusercontent.com/aida/ALJJyrD_T5R-LBt5hL4x49Mxwm5_T6BnP3SStDWipA1i_p1opav3zX1020HLwC6RVorFOdaX-lEUPzr49MM2Wkkd_sYT5fzdeR9dYQtEQ84IvYfEVx6X732lSyEJYDPJ_MjnxzQ04_PwbMwClre35VtGp0mtqPNxQzcchM1ObjgOUsYJnEUiCeM6K401ZdutZ6LaqLrPgIz8ZikUHZ5qjUOZw5XlPmShYEFEp5AdNz2qH1F2ogpjCAEo" alt="KBstarbiz business banking web application on an aluminum laptop" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-media-hover ease-media-hover" data-stitch-original-src="36bfc5ce831794a5===../../images/kbstarbiz_web.jpg"></div><div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1"><header class="flex items-baseline justify-between gap-4"><h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">KBstarbiz</h3><span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-muted shrink-0">Website</span></header><p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-muted text-pretty">A business banking web platform designed to organize multi account cash flow, approvals, and transaction records in a structured workspace.</p></div></a><a href="../project-detail/ProjectDetail.html?project=trust-solutions" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col rounded-md border border-light-border-subtle bg-light-surface-elevated overflow-hidden hover:border-light-border-strong focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change"><div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container border-b border-light-border-subtle"><img src="https://lh3.googleusercontent.com/aida/ALJJyrCJdf8bpmKYenyvz-O7d9kRE3q2HcIfeIdTrHyTYh4bQNBphSlqRP4xEl8KjbGQGyYW5eGzej6WXy75nNieT-5XJT8IlMFIwbQ1F6hOqZcXunrqdtHOz1sm6kUHj8_q2F5v32mBg0_onhomQbmUXdmBVOkNdjGK3MlqvJAY81WmkX5AV9yPK0faiDMXauwpeqa1vcrOntZ1ubEN71iYOMgkBB6M0vVei_FPpU5IigTUQTz03k6RpRNE" alt="Trust Solutions enterprise web platform displayed on a studio monitor" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-media-hover ease-media-hover" data-stitch-original-src="92b0a623b23d1d6b===../../images/trust_solutions.jpg"></div><div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1"><header class="flex items-baseline justify-between gap-4"><h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Trust Solutions</h3><span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-muted shrink-0">Website</span></header><p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-muted text-pretty">A modern enterprise software interface crafted to present service operations, client workspaces, and structured reporting with clarity.</p></div></a><a href="../project-detail/ProjectDetail.html?project=it-consultant-landing" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col rounded-md border border-light-border-subtle bg-light-surface-elevated overflow-hidden hover:border-light-border-strong focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change"><div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container border-b border-light-border-subtle"><img src="https://lh3.googleusercontent.com/aida/ALJJyrBuFSho9xYKBeRJNgv1M8_-nF8see47AkzKZCO8QZgpndjsToo6G0zMI8kN9k44HTPQLJBFAfSL50MHDV-D6GtCsgZ8f-7nDHlGH3tuS8m5ZNJOieAZPuu-X2ZwJCLLWWIMe7Nq5pCF8wjmspRj047gjuUDkFuaTIERNZHzMOQlbHYz-opPOCP-JlZgMuyaji3DV1-_pH_4xhxyLTjA-zK9orFnOtIb0IX3FAl5CuA09Dy1mBf_A2zWWhNZzU6y" alt="IT Consultant desktop landing page mockup on a studio display" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-media-hover ease-media-hover" data-stitch-original-src="a18e8263ea937409===../../images/it_consultant_landing.jpg"></div><div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1"><header class="flex items-baseline justify-between gap-4"><h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Landing Page Desktop IT Consultant</h3><span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-muted shrink-0">Website</span></header><p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-muted text-pretty">A desktop landing page design for an IT consultancy, pairing editorial typography and generous whitespace with clear service positioning.</p></div></a><a href="../project-detail/ProjectDetail.html?project=cartsier-checkout-app" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group h-full flex flex-col rounded-md border border-light-border-subtle bg-light-surface-elevated overflow-hidden hover:border-light-border-strong focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change"><div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container border-b border-light-border-subtle"><img src="https://lh3.googleusercontent.com/aida/ALJJyrCGG_GwK4qaJIr3tLTu9oAm3eR4gCnInG8s5R0TuR5uk1DR7ZusWxt2PXSsnSfgf-aPKyqTivIP8JyinTWhy9gY2QUeh2nFF1QgRgQ691LW6SSZ3iDZef0C04nXF2X_tIoxFzOqhqX2OwRqDA3tgyLDI-7axGGUyexwqTXH_41RvenFZFEV9Z8f73-CVYLNXAjNk1V4G4U5DU8HyvpGKMFZkK3gZ6Ypabti4C15frS-9VkikeFISjQd" alt="Cartsier Check Out App mobile shopping and checkout interface on a smartphone" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-media-hover ease-media-hover" data-stitch-original-src="b29c84dfcede4f93===../../images/cartsier_mobile.jpg"></div><div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1"><header class="flex items-baseline justify-between gap-4"><h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">Cartsier Check Out App</h3><span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-muted shrink-0">Mobile App</span></header><p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-muted text-pretty">A mobile checkout app interface designed to simplify cart review, payment selection, and order confirmation in a clean flow.</p></div></a></div>
+      </section>
+
+      <!-- About Preview -->
+      <section id="about" aria-labelledby="about-heading" class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-section-lg border-b border-light-border-subtle">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg md:gap-gutter-xl">
+          <div class="md:col-span-4">
+            <h2 id="about-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">About</h2>
+          </div>
+          <div class="md:col-span-8 flex flex-col gap-gutter-md max-w-prose">
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface text-pretty">
+              My approach to UI/UX design is centered around simplicity, usability, and visual consistency. I enjoy turning ideas into well structured interfaces that help users navigate websites and applications with ease.
+            </p>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-muted text-pretty">
+              I pay attention to details, from layout and typography to interactions, ensuring every element serves a clear purpose.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills & Tools -->
+      <section aria-labelledby="skills-heading" class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-section-lg border-b border-light-border-subtle">
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-gutter-lg md:gap-gutter-xl">
+          <div class="md:col-span-4">
+            <h2 id="skills-heading" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">Skills &amp; Tools</h2>
+          </div>
+          <div class="md:col-span-8 grid grid-cols-1 sm:grid-cols-2 gap-gutter-xl">
+            <div class="flex flex-col gap-gutter-md">
+              <h3 data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-muted uppercase tracking-wider border-b border-light-border-subtle pb-gutter-sm">Capabilities</h3>
+              <ul class="flex flex-col gap-gutter-sm">
+                <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">UI/UX Product Design</li>
+                <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Information Architecture &amp; User Flows</li>
+                <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Design Systems &amp; Component Libraries</li>
+                <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Responsive Web &amp; Mobile Interfaces</li>
+                <li data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">Interactive Prototyping</li>
+              </ul>
+            </div>
+            <div class="flex flex-col gap-gutter-md">
+              <h3 data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-muted uppercase tracking-wider border-b border-light-border-subtle pb-gutter-sm">Tools</h3>
+              <div class="flex flex-wrap gap-gutter-sm">
+                <span data-design-text-token="label-sm" class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-light-surface-container text-light-on-surface border border-light-border-subtle font-label text-label-sm">Figma</span>
+                <span data-design-text-token="label-sm" class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-light-surface-container text-light-on-surface border border-light-border-subtle font-label text-label-sm">FigJam</span>
+                <span data-design-text-token="label-sm" class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-light-surface-container text-light-on-surface border border-light-border-subtle font-label text-label-sm">Adobe XD</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact CTA -->
+      <section id="contact" aria-labelledby="contact-heading" class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl py-section-sm md:py-section-lg">
+        <div class="p-gutter-lg md:p-gutter-xl rounded-md border border-light-border-subtle bg-light-surface-elevated flex flex-col gap-gutter-lg">
+          <div class="flex flex-col md:flex-row md:items-center justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm max-w-xl">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-muted uppercase tracking-wider">Contact</span>
+              <h2 id="contact-heading" data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface">Let’s start a conversation</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-muted text-pretty">Available for UI/UX design collaborations, product reviews, and digital interface projects.</p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-md shrink-0">
+              <a href="mailto:milzam41@gmail.com" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-6 py-3 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-hover focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Email Milzam</span>
+              </a>
+              <button id="copy-email-btn" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-1.5 px-4 py-3 rounded-full bg-light-surface-container text-light-on-surface border border-light-border-subtle hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">content_copy</span>
+                <span id="copy-email-label" data-design-text-token="label-lg" class="font-label text-label-lg">milzam41@gmail.com</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="pt-gutter-lg border-t border-light-border-subtle flex flex-wrap items-center justify-between gap-gutter-md">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-muted uppercase tracking-wider">Connect WITH ME</span>
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <a href="https://dribbble.com/milzmm" target="_blank" rel="noopener noreferrer" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-light-surface text-light-on-surface border border-light-border-subtle hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">Dribbble</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_outward</span>
+              </a>
+              <a href="https://www.linkedin.com/in/milzamabielhadyan/" target="_blank" rel="noopener noreferrer" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-light-surface text-light-on-surface border border-light-border-subtle hover:border-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">
+                <span data-design-text-token="label-lg" class="font-label text-label-lg">LinkedIn</span>
+                <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_outward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-light-border-subtle bg-light-surface">
+      <div class="max-w-6xl mx-auto px-gutter-lg md:px-gutter-xl py-gutter-xl flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-muted">© 2026 Milzam. All rights reserved.</p>
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="../home/Home.html" class="font-label text-label-sm text-light-on-surface-muted hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-sm">Home</span>
+          </a>
+          <a href="../work/Work.html" class="font-label text-label-sm text-light-on-surface-muted hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-sm">Work</span>
+          </a>
+          <a href="#about" class="font-label text-label-sm text-light-on-surface-muted hover:text-light-on-surface transition-colors duration-state-change">
+            <span data-design-text-token="label-sm">About</span>
+          </a>
+          <button type="button" onclick="window.scrollTo({ top: 0, behavior: &#39;smooth&#39; })" class="inline-flex items-center gap-1 font-label text-label-sm text-light-on-surface-muted hover:text-light-on-surface transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_upward</span>
+            <span data-design-text-token="label-sm">Back to Top</span>
+          </button>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <script data-stitch-original-src="8ae863a9e71e721a===../../src/data/projects.js">/**
+ * Central project data for Milzam's UI/UX Design Portfolio.
+ * Replace placeholder copy and image paths with final project assets when ready.
+ */
+globalThis.PORTFOLIO_PROJECTS = [
+  {
+    id: 'kbstar-mobile-banking',
+    slug: 'kbstar-mobile-banking-app',
+    title: 'KBstar Mobile Banking App',
+    category: 'Mobile App',
+    year: '2023',
+    role: 'UI/UX Designer',
+    tools: ['Adobe XD'],
+    thumbnail: '../../uploads/background-1-b36863.png',
+    thumbnailAlt: 'KBstar Mobile Banking App screens showing home dashboard, top-up and bills',
+    summary:
+      'A mobile banking app interface for KBstar focused on a user-friendly and visually streamlined experience for everyday financial activities.',
+    overview:
+      "A mobile banking application UI/UX design for KBstar, focused on delivering a user-friendly and streamlined experience for everyday financial activities. Designed around KB Bank's modern purple identity, the interface combines minimal UI elements, clear visual hierarchy, and intuitive navigation to make banking services more accessible and efficient.",
+    objectives: [
+      'Design a personalized dashboard featuring account information, promotions, benefits, and essential financial shortcuts.',
+      'Organize top-up and bill payment services, including e-Wallets, data packages, and utilities, with intuitive navigation and quick search functionality.',
+      'Simplify recurring Internet & TV bill payments through saved favorites, recent billers, clear transaction summaries, and built-in payment reminders.'
+    ],
+    process: [
+      {
+        step: '01',
+        title: 'Brand Identity & Visual Strategy',
+        description:
+          "Established a visual direction based on KB Bank's modern purple identity, combining minimal UI elements with a clean visual hierarchy for a consistent banking experience."
+      },
+      {
+        step: '02',
+        title: 'Dashboard & Navigation Structure',
+        description:
+          'Designed a personalized home screen featuring account information, promotions, financial tools, and icon-based navigation for faster access to essential services.'
+      },
+      {
+        step: '03',
+        title: 'Top-Up & Bill Payment Flows',
+        description:
+          'Organized e-Wallet, data package, and utility services into accessible categories, while designing a guided Internet & TV bill payment flow with saved favorites and recent billers.'
+      },
+      {
+        step: '04',
+        title: 'Wireframing & UI Design in Adobe XD',
+        description:
+          'Developed wireframes and polished UI screens in Adobe XD, focusing on intuitive interactions, streamlined payment steps, and clear transaction confirmation details.'
+      }
+    ],
+    gallery: [
+      {
+        src: '../../images/kbstar_mobile.jpg',
+        alt: 'KBstar Mobile Banking App primary overview mockup'
+      },
+      {
+        src: '../../images/kbstarbiz_web.jpg',
+        alt: 'Companion cross-platform financial layout reference'
+      }
+    ]
+  },
+  {
+    id: 'kbstarbiz',
+    slug: 'kbstarbiz',
+    title: 'KBstarbiz',
+    category: 'Website',
+    year: '2023',
+    role: 'UI/UX Designer',
+    tools: ['Adobe XD'],
+    thumbnail: '../../images/kbstarbiz_web.jpg',
+    thumbnailAlt: 'KBstarbiz business banking web application on an aluminum laptop',
+    summary:
+      'A business banking web platform designed to organize multi account cash flow, approvals, and transaction records in a structured workspace.',
+    overview:
+      'Responsive business internet banking interface for KBstarbiz, designed to help SMEs and large enterprises manage their financial operations efficiently. The platform provides accessible financial tools and organized transaction workflows, allowing business users to handle payments, payroll, loans, and other banking services through a clear and consistent interface',
+    objectives: [
+      'Organize banking services through a structured navigation system covering transactions, payroll, loans, and tax payments.',
+      'Develop a guided bill payment workflow with business biller details, transaction previews, and transparent fee breakdowns.',
+      'Introduce an approval request process to support controlled and reliable business transactions.',
+      'Maintain visual consistency, readability, and intuitive form interactions across the platform.'
+    ],
+    process: [
+      {
+        step: '01',
+        title: 'Business Banking Structure',
+        description:
+          'Defined the overall interface structure around business banking needs, organizing essential services and financial tools for SMEs and enterprise users.'
+      },
+      {
+        step: '02',
+        title: 'Service Organization',
+        description:
+          'Designed a centralized dashboard with accessible shortcuts and a top navigation menu for transactions, payroll, loans, tax payments, and other banking services.'
+      },
+      {
+        step: '03',
+        title: 'Transaction & Payment Workflow',
+        description:
+          'Developed a structured bill payment journey, covering business biller information, transaction previews, fee breakdowns, and approval requests before payment execution.'
+      },
+      {
+        step: '04',
+        title: 'Interface Design & Design System',
+        description:
+          "Created responsive web interface layouts in Adobe XD, applying KB Bank's brand guidelines, purple color identity, consistent spacing, and clear form interactions to maintain usability across the platform."
+      }
+    ],
+    gallery: [
+      {
+        src: '../../images/kbstarbiz_web.jpg',
+        alt: 'KBstarbiz primary business banking dashboard'
+      },
+      {
+        src: '../../images/trust_solutions.jpg',
+        alt: 'KBstarbiz multi account cash flow overview'
+      },
+      {
+        src: '../../images/kbstarbiz_web.jpg',
+        alt: 'KBstarbiz transaction table and filter workspace'
+      },
+      {
+        src: '../../images/trust_solutions.jpg',
+        alt: 'KBstarbiz batch transfer approval queue'
+      },
+      {
+        src: '../../images/it_consultant_landing.jpg',
+        alt: 'KBstarbiz account statement and export view'
+      }
+    ]
+  },
+  {
+    id: 'trust-solutions',
+    slug: 'trust-solutions',
+    title: 'Trust Solutions',
+    category: 'Website',
+    year: '2025',
+    role: 'UI/UX Designer',
+    tools: ['Figma'],
+    thumbnail: '../../images/trust_solutions.jpg',
+    thumbnailAlt: 'Trust Solutions enterprise web platform displayed on a studio monitor',
+    summary:
+      'A modern enterprise software interface crafted to present service operations, client workspaces, and structured reporting with clarity.',
+    overview:
+      "Desktop landing page concept for Trust Solutions, a business consulting platform designed to establish a professional and trustworthy online presence. The interface highlights the company's core services, business partnerships, and contact information through a clean layout, bold typography, and a refined gradient color palette. The overall design focuses on creating a strong first impression while making business information easy to explore and understand.",
+    objectives: [
+      'Establish a professional brand presence through a modern and visually consistent landing page.',
+      'Build credibility by showcasing business partners and brand collaborations.',
+      'Create an accessible contact section that encourages potential clients to connect with the company.',
+      'Maintain clear visual hierarchy through bold typography, balanced spacing, and a refined gradient background.'
+    ],
+    process: [
+      {
+        step: '01',
+        title: 'Visual Direction & Brand Identity',
+        description:
+          'Established a professional visual direction using a refined color palette, gradient backgrounds, and bold typography to communicate trust, credibility, and a premium business identity.'
+      },
+      {
+        step: '02',
+        title: 'Content Structure & Information Hierarchy',
+        description:
+          'Organized the landing page into key sections, including the hero area, company services, business partnerships, and contact information to create a clear browsing experience.'
+      },
+      {
+        step: '03',
+        title: 'Layout Design & Visual Composition',
+        description:
+          'Developed a clean desktop layout with balanced spacing, minimal UI components, and consistent visual elements to improve readability and maintain a cohesive appearance.'
+      },
+      {
+        step: '04',
+        title: 'UI Design & Final Refinement',
+        description:
+          'Designed and refined the final interface in Figma, focusing on typography, color consistency, visual hierarchy, and intuitive navigation to deliver a polished web experience.'
+      }
+    ],
+    gallery: [
+      {
+        src: '../../images/trust_solutions.jpg',
+        alt: 'Trust Solutions desktop interface'
+      },
+      {
+        src: '../../images/it_consultant_landing.jpg',
+        alt: 'Trust Solutions editorial layout and typography system'
+      },
+      {
+        src: '../../images/kbstarbiz_web.jpg',
+        alt: 'Trust Solutions service capabilities and modular grid'
+      },
+      {
+        src: '../../images/trust_solutions.jpg',
+        alt: 'Trust Solutions responsive desktop view'
+      }
+    ]
+  },
+  {
+    id: 'it-consultant-landing',
+    slug: 'landing-page-desktop-it-consultant',
+    title: 'Landing Page Desktop IT Consultant',
+    category: 'Website',
+    year: '2025',
+    role: 'UI/UX Designer',
+    tools: ['Figma'],
+    thumbnail: '../../images/it_consultant_landing.jpg',
+    thumbnailAlt: 'IT Consultant desktop landing page mockup on a studio display',
+    summary:
+      'A desktop landing page design for an IT consultancy, pairing editorial typography and generous whitespace with clear service positioning.',
+    overview:
+      "Desktop landing page concept for an IT consulting company, designed to communicate innovation, professionalism, and technological expertise through a modern digital experience. The interface combines a dark monochrome color palette, metallic 3D visuals, and bold typography to create a distinctive futuristic identity. With a clean layout and intuitive navigation, the design aims to present the company's services while establishing a strong and trustworthy brand presence.",
+    objectives: [
+      'Establish a distinctive technology focused identity through a dark monochrome theme and metallic 3D visuals.',
+      'Create a strong hero section with bold typography and clear call to action buttons to capture user attention.',
+      'Organize website content with minimal navigation, balanced spacing, and clear visual hierarchy for an intuitive browsing experience.',
+      'Build a professional digital presence that reflects innovation, credibility, and modern IT consulting services.'
+    ],
+    process: [
+      {
+        step: '01',
+        title: 'Visual Concept & Art Direction',
+        description:
+          'Explored a futuristic design direction using a dark monochrome palette and metallic 3D elements to establish a premium technology aesthetic.'
+      },
+      {
+        step: '02',
+        title: 'Hero Section & Brand Presentation',
+        description:
+          'Developed a visually engaging hero section with bold typography and prominent call to action buttons to communicate the brand message and encourage user engagement.'
+      },
+      {
+        step: '03',
+        title: 'Layout Composition & Navigation',
+        description:
+          'Structured the landing page with minimal navigation, clean spacing, rounded components, and soft shadows to create a balanced and distraction free browsing experience.'
+      },
+      {
+        step: '04',
+        title: 'Wireframing & Interface Refinement',
+        description:
+          'Translated the initial concept into a polished desktop interface in Figma, refining typography, visual hierarchy, component consistency, and overall usability.'
+      }
+    ],
+    gallery: [
+      {
+        src: '../../images/it_consultant_landing.jpg',
+        alt: 'IT Consultant desktop landing page hero and layout'
+      },
+      {
+        src: '../../images/kbstar_mobile.jpg',
+        alt: 'Responsive visual consistency study'
+      }
+    ]
+  },
+  {
+    id: 'cartsier-checkout-app',
+    slug: 'cartsier-check-out-app',
+    title: 'Cartsier Check Out App',
+    category: 'Mobile App',
+    year: '2025',
+    role: 'UI/UX Designer',
+    tools: ['Figma'],
+    thumbnail: '../../images/cartsier_mobile.jpg',
+    thumbnailAlt: 'Cartsier Check Out App mobile shopping and checkout interface on a smartphone',
+    summary:
+      'A mobile checkout app interface designed to simplify cart review, payment selection, and order confirmation in a clean flow.',
+    overview:
+      'Mobile checkout interface concept for Cartsier, an e commerce application designed to provide a smooth and intuitive shopping experience. The design focuses on simplifying the purchasing journey through clear product information, accessible item customization, and a streamlined checkout flow. Combining a warm orange accent with a clean layout, the interface creates a visually engaging experience while helping users complete their purchases with ease.',
+    objectives: [
+      'Create a minimalist shopping cart that presents product details, pricing, and selected variations clearly.',
+      'Simplify product customization with accessible quantity selectors and size and color options.',
+      'Reduce friction throughout the purchasing journey with a consistent transition from product selection to cart and checkout.'
+    ],
+    process: [
+      {
+        step: '01',
+        title: 'User Flow & Purchase Journey',
+        description:
+          'Mapped the shopping journey from product selection to cart and checkout, identifying the essential steps needed to complete a purchase efficiently.'
+      },
+      {
+        step: '02',
+        title: 'Product Information & Cart Structure',
+        description:
+          'Designed a clean card based shopping cart that organizes product images, details, pricing, quantity controls, and variation options in an easy to understand layout.'
+      },
+      {
+        step: '03',
+        title: 'Interaction Design & Checkout Navigation',
+        description:
+          'Focused on intuitive interactions through accessible customization controls and a prominent checkout button, helping users move naturally between each purchasing stage.'
+      },
+      {
+        step: '04',
+        title: 'Visual Refinement',
+        description:
+          'Refined the interface in Figma using a warm orange accent, light background, and consistent UI components.'
+      }
+    ],
+    gallery: [
+      {
+        src: '../../images/cartsier_mobile.jpg',
+        alt: 'Cartsier Check Out App primary screens'
+      },
+      {
+        src: '../../images/kbstar_mobile.jpg',
+        alt: 'Cartsier Check Out App payment confirmation view'
+      }
+    ]
+  }
+];
+</script>
+  <script data-stitch-original-script="ff55bd4f741be0f3===../../uploads/background-1-b36863.png|||36bfc5ce831794a5===../../images/kbstarbiz_web.jpg|||92b0a623b23d1d6b===../../images/trust_solutions.jpg|||a18e8263ea937409===../../images/it_consultant_landing.jpg">
+    (function () {
+      var projects = globalThis.PORTFOLIO_PROJECTS || [
+        {
+          id: 'kbstar-mobile-banking',
+          title: 'KBstar Mobile Banking App',
+          category: 'Mobile App',
+          year: '2025',
+          thumbnail: 'https://lh3.googleusercontent.com/aida/ALJJyrBOm_KAKQvUdax0D652_DHE-Of0ooREIaapkc3Xe5J91jHnb-QSdcke5ouuVm_bZdRobRc_8pOT_BghTjRhEDqxTRcEortngFp1y_FdB0oREdn2YGPhl30DZpDOmwKfLa01b3AIsC2KZk7oLI98ilSAVuXAXBrCX12qC6gK6CVKBIXGfSDzCQFMMFcxbnVZMc3-jYLDB0VbE2hDsmnYYlJvJYwKaiajirpD9AEdgxg14i4CBKPvQiCK',
+          thumbnailAlt: 'KBstar Mobile Banking App screens showing home dashboard, top-up and bills',
+          summary: 'A mobile banking interface exploration focused on clear account hierarchy, everyday transfer flows, and calm financial legibility.'
+        },
+        {
+          id: 'kbstarbiz',
+          title: 'KBstarbiz',
+          category: 'Web App',
+          year: '2025',
+          thumbnail: 'https://lh3.googleusercontent.com/aida/ALJJyrD_T5R-LBt5hL4x49Mxwm5_T6BnP3SStDWipA1i_p1opav3zX1020HLwC6RVorFOdaX-lEUPzr49MM2Wkkd_sYT5fzdeR9dYQtEQ84IvYfEVx6X732lSyEJYDPJ_MjnxzQ04_PwbMwClre35VtGp0mtqPNxQzcchM1ObjgOUsYJnEUiCeM6K401ZdutZ6LaqLrPgIz8ZikUHZ5qjUOZw5XlPmShYEFEp5AdNz2qH1F2ogpjCAEo',
+          thumbnailAlt: 'KBstarbiz business banking web application on an aluminum laptop',
+          summary: 'A business banking web platform designed to organize multi-account cash flow, approvals, and transaction records in a structured workspace.'
+        },
+        {
+          id: 'trust-solutions',
+          title: 'Trust Solutions',
+          category: 'Web App',
+          year: '2024',
+          thumbnail: 'https://lh3.googleusercontent.com/aida/ALJJyrCJdf8bpmKYenyvz-O7d9kRE3q2HcIfeIdTrHyTYh4bQNBphSlqRP4xEl8KjbGQGyYW5eGzej6WXy75nNieT-5XJT8IlMFIwbQ1F6hOqZcXunrqdtHOz1sm6kUHj8_q2F5v32mBg0_onhomQbmUXdmBVOkNdjGK3MlqvJAY81WmkX5AV9yPK0faiDMXauwpeqa1vcrOntZ1ubEN71iYOMgkBB6M0vVei_FPpU5IigTUQTz03k6RpRNE',
+          thumbnailAlt: 'Trust Solutions enterprise web platform displayed on a studio monitor',
+          summary: 'A modern enterprise software interface crafted to present service operations, client workspaces, and structured reporting with clarity.'
+        },
+        {
+          id: 'it-consultant-landing',
+          title: 'Landing Page Desktop - IT Consultant',
+          category: 'Landing Page',
+          year: '2024',
+          thumbnail: 'https://lh3.googleusercontent.com/aida/ALJJyrBuFSho9xYKBeRJNgv1M8_-nF8see47AkzKZCO8QZgpndjsToo6G0zMI8kN9k44HTPQLJBFAfSL50MHDV-D6GtCsgZ8f-7nDHlGH3tuS8m5ZNJOieAZPuu-X2ZwJCLLWWIMe7Nq5pCF8wjmspRj047gjuUDkFuaTIERNZHzMOQlbHYz-opPOCP-JlZgMuyaji3DV1-_pH_4xhxyLTjA-zK9orFnOtIb0IX3FAl5CuA09Dy1mBf_A2zWWhNZzU6y',
+          thumbnailAlt: 'IT Consultant desktop landing page mockup on a studio display',
+          summary: 'A desktop landing page design for an IT consultancy, pairing editorial typography and generous whitespace with clear service positioning.'
+        }
+      ];
+
+      var grid = document.getElementById('selected-works-grid');
+      if (grid) {
+        grid.innerHTML = projects.map(function (project) {
+          return (
+            '<a href="../project-detail/ProjectDetail.html?project=' + encodeURIComponent(project.id) + '" ' +
+            'data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" ' +
+            'class="group h-full flex flex-col rounded-md border border-light-border-subtle bg-light-surface-elevated overflow-hidden hover:border-light-border-strong focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary transition-colors duration-state-change ease-state-change">' +
+              '<div class="aspect-[4/3] w-full overflow-hidden bg-light-surface-container border-b border-light-border-subtle">' +
+                '<img src="' + project.thumbnail + '" alt="' + project.thumbnailAlt + '" class="w-full h-full object-cover group-hover:scale-[1.02] transition-transform duration-media-hover ease-media-hover" />' +
+              '</div>' +
+              '<div class="p-gutter-lg flex flex-col gap-gutter-sm flex-1">' +
+                '<header class="flex items-baseline justify-between gap-4">' +
+                  '<h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">' + project.title + '</h3>' +
+                  '<span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-muted shrink-0">' + project.category + '</span>' +
+                '</header>' +
+                '<p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-muted text-pretty">' + project.summary + '</p>' +
+              '</div>' +
+            '</a>'
+          );
+        }).join('');
+      }
+
+      var menuBtn = document.getElementById('mobile-menu-toggle');
+      var mobileMenu = document.getElementById('mobile-menu');
+      var menuIcon = document.getElementById('mobile-menu-icon');
+      if (menuBtn && mobileMenu) {
+        menuBtn.addEventListener('click', function () {
+          var isHidden = mobileMenu.hasAttribute('hidden');
+          if (isHidden) {
+            mobileMenu.removeAttribute('hidden');
+            menuBtn.setAttribute('aria-expanded', 'true');
+            if (menuIcon) menuIcon.textContent = 'close';
+          } else {
+            mobileMenu.setAttribute('hidden', '');
+            menuBtn.setAttribute('aria-expanded', 'false');
+            if (menuIcon) menuIcon.textContent = 'menu';
+          }
+        });
+      }
+
+      var copyBtn = document.getElementById('copy-email-btn');
+      var copyLabel = document.getElementById('copy-email-label');
+      if (copyBtn && copyLabel) {
+        copyBtn.addEventListener('click', function () {
+          var email = 'milzam41@gmail.com';
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(email).catch(function () {});
+          }
+          copyLabel.textContent = 'Copied email';
+          setTimeout(function () {
+            copyLabel.textContent = email;
+          }, 1800);
+        });
+      }
+    })();
+  </script>
+
+
+<iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;"></iframe></body></html>
