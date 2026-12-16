@@ -20,7 +20,7 @@ export function SiteHeader() {
           onClick={() => setMobileMenuOpen(false)}
           className="text-[18px] leading-[26px] tracking-[-0.1px] font-medium text-light-on-surface hover:text-light-on-surface-muted transition-colors duration-150 ease-out focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-light-primary whitespace-nowrap shrink-0"
         >
-          Milzam
+          Milzam Portfolio
         </Link>
 
         <nav
